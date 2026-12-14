@@ -7,15 +7,15 @@
 Нужны доступ к GitHub и репозиторию XanMod, права `sudo`, а также установленные `bash`, `curl`, `gpg` и `lsb_release`. Запустите в интерактивной SSH-сессии:
 
 ```bash
-sudo bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/thekhabarof/xanmod/master/xanmod.sh) || exit 1; [ -n "$script" ] || exit 1; bash -c "$script"'
+sudo bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/thekhabaroff/xanmod/master/xanmod.sh) || exit 1; [ -n "$script" ] || exit 1; bash -c "$script"'
 ```
 
-Команда загружает скрипт в память и запускает его, не сохраняя `xanmod.sh` на сервере. Для работы ссылки файл `xanmod.sh` должен находиться в корне ветки `master` публичного репозитория `thekhabarof/xanmod`.
+Команда загружает скрипт в память и запускает его, не сохраняя `xanmod.sh` на сервере. Для работы ссылки файл `xanmod.sh` должен находиться в корне ветки `master` публичного репозитория `thekhabaroff/xanmod`.
 
 Если APT необходимо использовать только по IPv4, запустите:
 
 ```bash
-sudo bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/thekhabarof/xanmod/master/xanmod.sh) || exit 1; [ -n "$script" ] || exit 1; bash -c "$script" _ --ipv4'
+sudo bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/thekhabaroff/xanmod/master/xanmod.sh) || exit 1; [ -n "$script" ] || exit 1; bash -c "$script" _ --ipv4'
 ```
 
 Скрипт автоматически определит уровень x86-64 и выберет пакет:
